@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Awareness Tool</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin-right: 10px;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .result {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Phishing Awareness Quiz</h2>
+    <div class="question" id="questionBox">
+      <p id="questionText">Example: You receive an email from 'support@paypa1.com' asking to verify your account. What do you do?</p>
+      <button onclick="answer(true)">Phishing</button>
+      <button onclick="answer(false)">Legit</button>
+    </div>
+    <div class="result" id="resultBox"></div>
+  </div>  <script>
+    const questions = [
+      {
+        text: "You receive an email from 'support@paypa1.com' asking to verify your account.",
+        isPhishing: true
+      },
+      {
+        text: "Your friend sends you a link to a Google Drive file you've been expecting.",
+        isPhishing: false
+      },
+      {
+        text: "An email from your bank asks you to confirm your password by clicking a link.",
+        isPhishing: true
+      },
+      {
+        text: "You receive a confirmation email from a recent purchase you made on Amazon.",
+        isPhishing: false
+      }
+    ];
+
+    let current = 0;
+    let score = 0;
+
+    function answer(choice) {
+      if (choice === questions[current].isPhishing) {
+        score++;
+        document.getElementById("resultBox").textContent = "Correct!";
+      } else {
+        document.getElementById("resultBox").textContent = "Incorrect. This is a " + (questions[current].isPhishing ? "phishing attempt." : "legitimate message.");
+      }
+
+      current++;
+      if (current < questions.length) {
+        setTimeout(() => {
+          document.getElementById("resultBox").textContent = "";
+          document.getElementById("questionText").textContent = questions[current].text;
+        }, 1500);
+      } else {
+        setTimeout(() => {
+          document.getElementById("questionBox").innerHTML = <p>Quiz Complete! Your score: ${score}/${questions.length}</p>;
+          document.getElementById("resultBox").textContent = "";
+        }, 1500);
+      }
+    }
+  </script></body>
+</html>

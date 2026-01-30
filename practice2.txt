@@ -1,0 +1,7 @@
+hello, welcome to the new file
+Opening file with 'with' keyword
+news={
+    "articles":[{
+        "title":"new"
+    }]
+}

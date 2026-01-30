@@ -1,0 +1,91 @@
+reguler expression
+pywin32
+shutil module
+requests module
+os module
+
+
+1. Scapy
+Purpose: Network packet manipulation and analysis.
+Use cases: Scapy is widely used for creating, sending, and receiving network packets, network scanning, and vulnerability testing. It allows you to easily interact with network traffic.
+Website: Scapy
+
+2. Requests
+Purpose: HTTP requests handling.
+Use cases: Used for web scraping, sending HTTP requests, and performing attacks like brute force or SQL injection in penetration testing.
+Website: Requests
+
+3. Paramiko
+Purpose: SSH protocol implementation.
+Use cases: Paramiko is used for managing SSH connections, automating remote logins, and executing commands on remote machines. It's often used in penetration testing for network exploitation.
+Website: Paramiko
+
+4. Socket
+Purpose: Low-level network interface.
+Use cases: Allows low-level network communication, useful for building your own network scanners, or creating custom tools for penetration testing.
+Website: Socket Docs
+
+5. Cryptography
+Purpose: Cryptographic operations.
+Use cases: Provides both high-level and low-level cryptographic functions such as encryption, decryption, hashing, and public/private key handling.
+Website: Cryptography
+
+6. PyCryptoDome
+Purpose: Cryptographic algorithms.
+Use cases: PyCryptoDome provides a wide range of cryptographic primitives such as AES, RSA, etc. It's essential for secure communications and creating encryption tools.
+Website: PyCryptoDome
+
+7. Volatility
+Purpose: Memory forensics.
+Use cases: Used for analyzing memory dumps and performing live forensics to detect malware, uncover artifacts, and reconstruct activities on an infected system.
+Website: Volatility
+
+8. Impacket
+Purpose: Networking and protocol implementation.
+Use cases: A collection of Python classes for working with network protocols like SMB, ICMP, and more. Often used in penetration testing for exploiting network vulnerabilities.
+Website: Impacket
+
+9. Burp Suite (with Python Integration)
+Purpose: Web vulnerability scanner.
+Use cases: Burp Suite is a popular tool for web application security testing, and you can use its Python API to automate tasks like vulnerability scanning, crawling, and more.
+Website: Burp Suite
+
+10. pwntools
+Purpose: Exploit development and CTF challenges.
+Use cases: PwnTools is a CTF (Capture The Flag) framework used to develop exploits, interact with binaries, and automate the process of solving CTF challenges.
+Website: pwntools
+
+11. Kali Linux Python Tools
+Purpose: A suite of tools for penetration testing.
+Use cases: Kali Linux provides Python scripts and tools (such as nmap, netdiscover, and aircrack-ng) for network scanning, vulnerability assessment, and penetration testing.
+Website: Kali Linux
+
+12. PyShark
+Purpose: Packet parsing.
+Use cases: PyShark is a Python wrapper for the Wireshark packet analysis tool, making it easier to work with network captures (pcap files) and parse them programmatically.
+Website: PyShark
+
+13. Sherlock
+Purpose: Social media username searching.
+Use cases: Sherlock is a Python tool for finding social media accounts associated with a specific username, which is helpful for OSINT (Open Source Intelligence) investigations.
+Website: Sherlock
+
+14. Nikto
+Purpose: Web server scanner.
+Use cases: Nikto is a comprehensive web server scanner that checks for over 6,700 vulnerabilities in web servers, CGI scripts, and other components.
+Website: Nikto
+
+15. Autopsy
+Purpose: Digital forensics.
+Use cases: Autopsy is an open-source tool for digital forensics, often used to analyze hard drives and smartphones. It can be used with Python to create custom modules for forensic analysis.
+Website: Autopsy
+
+16. Fuzzing Tools (Atheris, boofuzz, etc.)
+Purpose: Fuzz testing for vulnerabilities.
+Use cases: These tools are used to automatically generate inputs for software and find security vulnerabilities, which is particularly helpful in identifying memory corruption issues.
+Website: Atheris, boofuzz
+
+17. OSINT Libraries
+Purpose: Open-source intelligence gathering.
+Use cases: Libraries like osint, googlesearch-python, and TheHarvester are used to collect public information from a variety of sources like search engines and social media.
+Website: TheHarvester

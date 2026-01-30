@@ -1,0 +1,12 @@
+virtual envirnoment:
+                this a isolated envirnoment for python where you can inastall packages of different versions
+
+commands to this whole process:
+1.create a folder
+1.open the folder in powershell
+3.python -m vanv "file name" -> create a file with a file name
+4.filename\scripts\activate.ps1 -> activate this file (now you can run python here and can also inastalldifferent python packages with different versions)
+5. deactivate -> deactivate the activated file
+6. pip freeze -> show all packages in the file
+7.pip freeze > requirements.txt -> create file named requirements.txt and store all package name with their versions
+8. pip install -r requirements.txt -> this will install all packages in requirements file with the same version
